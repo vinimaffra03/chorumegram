@@ -1,0 +1,41 @@
+body {
+  font-family: "Georgia", serif;
+  background: #f9f7f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background: #000000;
+  color: #5d0505;
+}
+
+#map {
+  height: 500px;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu {
+  text-align: center;
+  margin: 20px;
+}
+
+.btn {
+  background: #d4af37;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #b9982f;
+}
